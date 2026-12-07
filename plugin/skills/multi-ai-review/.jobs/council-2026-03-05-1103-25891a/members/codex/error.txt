@@ -1,6 +1,6 @@
 OpenAI Codex v0.107.0 (research preview)
 --------
-workdir: /Users/kwak/Projects/ai/claude-imple-skills
+workdir: ~/Projects/ai/claude-imple-skills
 model: gpt-5.3-codex
 provider: openai
 approval: never
@@ -120,9 +120,9 @@ mcp startup: ready: pencil
 codex
 요청하신 13개 케이스를 실제 저장소 기준으로 하나씩 추적하고, `project-overview.md`/`user-scenarios.md`와의 정합성까지 확인하겠습니다. 먼저 관련 문서와 workflow-guide 스킬 파일에서 v4.9.0 알고리즘 정의를 직접 대조하겠습니다.
 exec
-/bin/zsh -lc 'pwd && ls -la' in /Users/kwak/Projects/ai/claude-imple-skillsexec
-/bin/zsh -lc "rg --files | rg -n \"workflow-guide|project-overview|user-scenarios|TASKS|SKILL\\.md|README\"" in /Users/kwak/Projects/ai/claude-imple-skills succeeded in 52ms:
-/Users/kwak/Projects/ai/claude-imple-skills
+/bin/zsh -lc 'pwd && ls -la' in ~/Projects/ai/claude-imple-skillsexec
+/bin/zsh -lc "rg --files | rg -n \"workflow-guide|project-overview|user-scenarios|TASKS|SKILL\\.md|README\"" in ~/Projects/ai/claude-imple-skills succeeded in 52ms:
+~/Projects/ai/claude-imple-skills
 total 208
 drwxr-xr-x@ 21 kwak  staff    672 Mar  5 15:05 .
 drwxr-xr-x  23 kwak  staff    736 Mar  4 11:41 ..
@@ -164,8 +164,8 @@ drwxr-xr-x@  3 kwak  staff     96 Mar  2 02:37 ref
 107:skills/changelog/SKILL.md
 118:skills/orchestrate-standalone/SKILL.md
 exec
-/bin/zsh -lc "rg -n \"project-overview|user-scenarios|scenario|v4\\.9\\.0|get_recommendation|ALGORITHM\" skills/workflow-guide -S" in /Users/kwak/Projects/ai/claude-imple-skillsexec
-/bin/zsh -lc "ls -la skills/workflow-guide && find skills/workflow-guide -maxdepth 3 -type f | sed 's#"'^#- #'"'" in /Users/kwak/Projects/ai/claude-imple-skills succeeded in 52ms:
+/bin/zsh -lc "rg -n \"project-overview|user-scenarios|scenario|v4\\.9\\.0|get_recommendation|ALGORITHM\" skills/workflow-guide -S" in ~/Projects/ai/claude-imple-skillsexec
+/bin/zsh -lc "ls -la skills/workflow-guide && find skills/workflow-guide -maxdepth 3 -type f | sed 's#"'^#- #'"'" in ~/Projects/ai/claude-imple-skills succeeded in 52ms:
 skills/workflow-guide/SKILL.md:198:ALGORITHM get_recommendation():
 skills/workflow-guide/SKILL.md:579:**Last Updated**: 2026-03-05 (v4.9.0 - ④⑤에 incomplete_tasks>0 조건 추가 (완료 상태에서 governance-setup/install.sh 오추천 방지))
  succeeded in 52ms:
@@ -177,16 +177,16 @@ drwxr-xr-x@ 22 kwak  staff    704 Mar  5 14:37 ..
 codex
 알고리즘 본문은 `skills/workflow-guide/SKILL.md`에 있고, 해당 파일이 v4.9.0으로 보입니다. 이제 `project-overview.md`, `user-scenarios.md` 위치를 찾아 실제 요구사항과 라우팅 규칙을 대조하겠습니다.
 exec
-/bin/zsh -lc "rg --files | rg -n \"project-overview\\.md|user-scenarios\\.md|workflow-guide\"" in /Users/kwak/Projects/ai/claude-imple-skills succeeded in 51ms:
+/bin/zsh -lc "rg --files | rg -n \"project-overview\\.md|user-scenarios\\.md|workflow-guide\"" in ~/Projects/ai/claude-imple-skills succeeded in 51ms:
 39:skills/workflow-guide/SKILL.md
 exec
-/bin/zsh -lc "find . -type f \\( -name \"project-overview.md\" -o -name \"user-scenarios.md\" \\)" in /Users/kwak/Projects/ai/claude-imple-skills succeeded in 52ms:
+/bin/zsh -lc "find . -type f \\( -name \"project-overview.md\" -o -name \"user-scenarios.md\" \\)" in ~/Projects/ai/claude-imple-skills succeeded in 52ms:
 ./docs/explain/user-scenarios.md
 ./docs/explain/project-overview.md
 exec
-/bin/zsh -lc "nl -ba skills/workflow-guide/SKILL.md | sed -n '170,290p'" in /Users/kwak/Projects/ai/claude-imple-skillsexec
-/bin/zsh -lc "nl -ba docs/explain/project-overview.md | sed -n '1,260p'" in /Users/kwak/Projects/ai/claude-imple-skillsexec
-/bin/zsh -lc "nl -ba docs/explain/user-scenarios.md | sed -n '1,320p'" in /Users/kwak/Projects/ai/claude-imple-skills succeeded in 52ms:
+/bin/zsh -lc "nl -ba skills/workflow-guide/SKILL.md | sed -n '170,290p'" in ~/Projects/ai/claude-imple-skillsexec
+/bin/zsh -lc "nl -ba docs/explain/project-overview.md | sed -n '1,260p'" in ~/Projects/ai/claude-imple-skillsexec
+/bin/zsh -lc "nl -ba docs/explain/user-scenarios.md | sed -n '1,320p'" in ~/Projects/ai/claude-imple-skills succeeded in 52ms:
    170	# ⚠️ incomplete=0 AND tasks>0 → all_tasks_completed = true → /audit 경로
    171	
    172	# 10. 거버넌스 권장 조건 감지
@@ -250,8 +250,8 @@ exec
     19	```
     20	
 exec
-/bin/zsh -lc "nl -ba docs/explain/user-scenarios.md | sed -n '320,620p'" in /Users/kwak/Projects/ai/claude-imple-skillsexec
-/bin/zsh -lc "nl -ba docs/explain/project-overview.md | sed -n '260,520p'" in /Users/kwak/Projects/ai/claude-imple-skills succeeded in 53ms:
+/bin/zsh -lc "nl -ba docs/explain/user-scenarios.md | sed -n '320,620p'" in ~/Projects/ai/claude-imple-skillsexec
+/bin/zsh -lc "nl -ba docs/explain/project-overview.md | sed -n '260,520p'" in ~/Projects/ai/claude-imple-skills succeeded in 53ms:
    260	2. `model-routing.yaml`에서 `task.owner` 기반 검색
    261	3. Claude 모델명(`sonnet`, `opus`, `haiku`) → `claude` fallback
    262	4. CLI 존재 확인 + fallback
@@ -296,9 +296,9 @@ exec
 codex
 핵심 문서 3개를 대조해보니, v4.9.0 알고리즘과 시나리오 매핑 표가 이미 `SKILL.md`에 포함돼 있습니다. 지금은 13개 케이스를 개별로 재추적하면서, 문서 간 기준 충돌(특히 ④·⑤·S7 직접호출) 여부를 점검 중입니다.
 exec
-/bin/zsh -lc 'rg -n "S7|직접 호출|우회|governance|install.sh|incomplete_tasks|AGENT_COUNT" skills/workflow-guide/SKILL.md -S' in /Users/kwak/Projects/ai/claude-imple-skillsexec
-/bin/zsh -lc "nl -ba skills/workflow-guide/SKILL.md | sed -n '290,430p'" in /Users/kwak/Projects/ai/claude-imple-skillsexec
-/bin/zsh -lc "nl -ba skills/workflow-guide/SKILL.md | sed -n '430,620p'" in /Users/kwak/Projects/ai/claude-imple-skills succeeded in 52ms:
+/bin/zsh -lc 'rg -n "S7|직접 호출|우회|governance|install.sh|incomplete_tasks|AGENT_COUNT" skills/workflow-guide/SKILL.md -S' in ~/Projects/ai/claude-imple-skillsexec
+/bin/zsh -lc "nl -ba skills/workflow-guide/SKILL.md | sed -n '290,430p'" in ~/Projects/ai/claude-imple-skillsexec
+/bin/zsh -lc "nl -ba skills/workflow-guide/SKILL.md | sed -n '430,620p'" in ~/Projects/ai/claude-imple-skills succeeded in 52ms:
 30:기획 시작 ──────────── /governance-setup (Mini-PRD 내장)
 59:| **`/governance-setup`** | `/governance-setup` | 거버넌스 + Mini-PRD 기획 |
 165:AGENT_COUNT=$(ls .claude/agents/*.md 2>/dev/null | wc -l | tr -d ' ')
@@ -419,7 +419,7 @@ run_case S5 /recover 0 1 1 0 20 10 0 0 no 1
 run_case S6 /recover 1 0 1 0 100 20 0 5 yes 12
 run_case S1-done /audit 0 0 1 0 20 0 0 0 no 1
 run_case edge-small-new "/agile auto" 0 0 1 0 15 10 0 0 no 1
-'"'" in /Users/kwak/Projects/ai/claude-imple-skills succeeded in 52ms:
+'"'" in ~/Projects/ai/claude-imple-skills succeeded in 52ms:
 PASS|S1|/tasks-init
 PASS|S1-migrate|/tasks-migrate
 PASS|S2|/governance-setup
@@ -438,10 +438,10 @@ codex
 검증 결과: **요청하신 13개 케이스 모두 v4.9.0 알고리즘과 일치**했습니다.
 
 기준 확인 파일:
-- [workflow-guide 알고리즘 본문](/Users/kwak/Projects/ai/claude-imple-skills/skills/workflow-guide/SKILL.md:198)
-- [workflow-guide 시나리오 추적표](/Users/kwak/Projects/ai/claude-imple-skills/skills/workflow-guide/SKILL.md:258)
-- [project-overview 진단 파이프라인](/Users/kwak/Projects/ai/claude-imple-skills/docs/explain/project-overview.md:280)
-- [user-scenarios 커버리지(S1,S2,S3,S5,S6만 workflow-guide)](/Users/kwak/Projects/ai/claude-imple-skills/docs/explain/user-scenarios.md:585)
+- [workflow-guide 알고리즘 본문](~/Projects/ai/claude-imple-skills/skills/workflow-guide/SKILL.md:198)
+- [workflow-guide 시나리오 추적표](~/Projects/ai/claude-imple-skills/skills/workflow-guide/SKILL.md:258)
+- [project-overview 진단 파이프라인](~/Projects/ai/claude-imple-skills/docs/explain/project-overview.md:280)
+- [user-scenarios 커버리지(S1,S2,S3,S5,S6만 workflow-guide)](~/Projects/ai/claude-imple-skills/docs/explain/user-scenarios.md:585)
 
 케이스별 판정:
 1. S1 → `/tasks-init` ✅  

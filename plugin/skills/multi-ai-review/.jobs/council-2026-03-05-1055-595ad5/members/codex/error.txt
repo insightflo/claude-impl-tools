@@ -1,6 +1,6 @@
 OpenAI Codex v0.107.0 (research preview)
 --------
-workdir: /Users/kwak/Projects/ai/claude-imple-skills
+workdir: ~/Projects/ai/claude-imple-skills
 model: gpt-5.3-codex
 provider: openai
 approval: never

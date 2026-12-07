@@ -1,10 +1,10 @@
 OpenAI Codex v0.111.0 (research preview)
 --------
-workdir: /Users/kwak/Projects/ai/claude-imple-skills
+workdir: ~/Projects/ai/claude-imple-skills
 model: gpt-5.4
 provider: openai
 approval: never
-sandbox: workspace-write [workdir, /tmp, $TMPDIR, /Users/kwak/.codex/memories]
+sandbox: workspace-write [workdir, /tmp, $TMPDIR, ~/.codex/memories]
 reasoning effort: medium
 reasoning summaries: none
 session id: 019cc7d8-bd74-7213-9e4b-367fbb8f83c6

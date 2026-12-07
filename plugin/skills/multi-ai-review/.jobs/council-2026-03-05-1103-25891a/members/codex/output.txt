@@ -1,10 +1,10 @@
 검증 결과: **요청하신 13개 케이스 모두 v4.9.0 알고리즘과 일치**했습니다.
 
 기준 확인 파일:
-- [workflow-guide 알고리즘 본문](/Users/kwak/Projects/ai/claude-imple-skills/skills/workflow-guide/SKILL.md:198)
-- [workflow-guide 시나리오 추적표](/Users/kwak/Projects/ai/claude-imple-skills/skills/workflow-guide/SKILL.md:258)
-- [project-overview 진단 파이프라인](/Users/kwak/Projects/ai/claude-imple-skills/docs/explain/project-overview.md:280)
-- [user-scenarios 커버리지(S1,S2,S3,S5,S6만 workflow-guide)](/Users/kwak/Projects/ai/claude-imple-skills/docs/explain/user-scenarios.md:585)
+- [workflow-guide 알고리즘 본문](~/Projects/ai/claude-imple-skills/skills/workflow-guide/SKILL.md:198)
+- [workflow-guide 시나리오 추적표](~/Projects/ai/claude-imple-skills/skills/workflow-guide/SKILL.md:258)
+- [project-overview 진단 파이프라인](~/Projects/ai/claude-imple-skills/docs/explain/project-overview.md:280)
+- [user-scenarios 커버리지(S1,S2,S3,S5,S6만 workflow-guide)](~/Projects/ai/claude-imple-skills/docs/explain/user-scenarios.md:585)
 
 케이스별 판정:
 1. S1 → `/tasks-init` ✅  

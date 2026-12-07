@@ -1,7 +1,7 @@
 {
   "id": "council-2026-03-06-0904-66d377",
   "createdAt": "2026-03-06T09:04:24.476Z",
-  "configPath": "/Users/kwak/Projects/ai/claude-imple-skills/skills/multi-ai-review/council.config.yaml",
+  "configPath": "~/Projects/ai/claude-imple-skills/skills/multi-ai-review/council.config.yaml",
   "hostRole": "unknown",
   "chairmanRole": "claude",
   "settings": {
