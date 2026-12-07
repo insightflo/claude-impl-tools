@@ -233,7 +233,7 @@ function resolveWhiteboxRuntime(projectRoot) {
   const skillRoots = [
     explicitRoot,
     path.join(os.homedir(), '.claude', 'claude-imple-skills'),
-    '/Users/kwak/Projects/ai/claude-imple-skills',
+    path.join(os.homedir(), 'Projects', 'ai', 'claude-imple-skills'),
   ].filter(Boolean);
 
   const collabInitCandidates = [

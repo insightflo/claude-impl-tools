@@ -338,10 +338,10 @@ describe('formatWarningContext', () => {
 
 describe('toRelativePath', () => {
   test('converts absolute path to relative', () => {
-    const projectDir = '/Users/kwak/Projects/my-project';
+    const projectDir = '/home/testuser/Projects/my-project';
     process.env.CLAUDE_PROJECT_DIR = projectDir;
 
-    const absolutePath = '/Users/kwak/Projects/my-project/src/components/Button.tsx';
+    const absolutePath = '/home/testuser/Projects/my-project/src/components/Button.tsx';
     const relative = toRelativePath(absolutePath);
 
     expect(relative).toBe('src/components/Button.tsx');

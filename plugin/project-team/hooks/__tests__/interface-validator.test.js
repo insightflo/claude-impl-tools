@@ -831,10 +831,10 @@ describe('formatImpactJson', () => {
 
 describe('toRelativePath', () => {
   test('converts absolute path to relative', () => {
-    const projectDir = '/Users/kwak/Projects/my-project';
+    const projectDir = '/home/testuser/Projects/my-project';
     process.env.CLAUDE_PROJECT_DIR = projectDir;
 
-    const absolutePath = '/Users/kwak/Projects/my-project/contracts/interfaces/member-api.yaml';
+    const absolutePath = '/home/testuser/Projects/my-project/contracts/interfaces/member-api.yaml';
     const relative = toRelativePath(absolutePath);
 
     expect(relative).toBe('contracts/interfaces/member-api.yaml');

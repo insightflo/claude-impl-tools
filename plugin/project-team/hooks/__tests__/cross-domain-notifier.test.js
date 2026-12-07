@@ -939,10 +939,10 @@ describe('formatNotificationReport', () => {
 
 describe('toRelativePath', () => {
   test('converts absolute path to relative', () => {
-    const projectDir = '/Users/kwak/Projects/my-project';
+    const projectDir = '/home/testuser/Projects/my-project';
     process.env.CLAUDE_PROJECT_DIR = projectDir;
 
-    const result = toRelativePath('/Users/kwak/Projects/my-project/contracts/interfaces/member-api.yaml');
+    const result = toRelativePath('/home/testuser/Projects/my-project/contracts/interfaces/member-api.yaml');
     expect(result).toBe('contracts/interfaces/member-api.yaml');
   });
 
